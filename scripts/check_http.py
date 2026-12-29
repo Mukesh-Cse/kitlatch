@@ -66,9 +66,40 @@ def check_cases(port, record):
         print(name, *actual)
 
 
+def time_previews(port):
+    """Measure a serial loopback baseline. Never take a remote target."""
+    samples = []
+    requests = []
+    for name in ("corrected", "swapped", "unreadable", "unstable"):
+        payload = (ROOT / "fixtures" / f"{name}.json").read_bytes()
+        expected = json.loads((ROOT / "docs" / "responses" / f"{name}.json").read_bytes())
+        requests.append((payload, expected))
+
+    connection = http.client.HTTPConnection(HOST, port, timeout=3)
+    try:
+        # Keep a single connection warm. Exclude file I/O and client JSON parsing.
+        for i in range(4100):
+            body, expected = requests[i % len(requests)]
+            start = time.perf_counter_ns()
+            connection.request("POST", "/v1/assessments", body, {"Content-Type": "application/json"})
+            response = connection.getresponse()
+            raw = response.read()
+            elapsed = time.perf_counter_ns() - start
+            if response.status != 200 or json.loads(raw) != expected or response.will_close:
+                raise RuntimeError(f"Unexpected response or connection close at request {i + 1}")
+            if i >= 100:
+                samples.append(elapsed)
+    finally:
+        connection.close()
+    samples.sort()
+    print(f"4000 serial previews | p50 {samples[1999] / 1e6:.3f} ms | p95 {samples[3799] / 1e6:.3f} ms")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--record", action="store_true", help="rewrite the example responses")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--timings", action="store_true", help="time 4000 local HTTP previews")
+    mode.add_argument("--record", action="store_true", help="rewrite the example responses")
     args = parser.parse_args()
     if not BINARY.is_file():
         parser.error("Build with cargo build --release --locked first")
@@ -79,6 +110,8 @@ def main():
         try:
             wait_until_listening(server, port)
             check_cases(port, args.record)
+            if args.timings:
+                time_previews(port)
         finally:
             if server.poll() is None:
                 if os.name == "nt":

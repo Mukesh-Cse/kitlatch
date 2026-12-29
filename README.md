@@ -70,6 +70,8 @@ The last command uses only the Python standard library. It launches the actual r
 
 One integration test makes every permutation of the six distinct labels and submits all 720 layouts through the router. Exactly one matches. The 719 other arrangements hold. Only the 15 possible single-pair exchanges receive a swap hint. This is exhaustive for that synthetic layout, and says nothing about a live camera's accuracy.
 
+For a repeatable, single-client experiment, run `python3 scripts/check_http.py --timings` after the release build. See the [local timing method and three recorded runs](docs/quality.md#a-local-timing-baseline).
+
 ## Scope and next milestone
 
 | Built and tested locally | Later work |

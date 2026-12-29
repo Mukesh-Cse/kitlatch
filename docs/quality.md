@@ -24,6 +24,20 @@ python3 scripts/check_http.py
 
 Useful review commands include `cargo test --locked all_720`, `cargo test --locked reject_unsupported` and `cargo test --locked two_matching_frames`. For a bug report preserve the smallest synthetic input, exact command, code revision, observed output and expected behavior. Add a failing test, explain the root cause, make the smallest fix and rerun the whole suite. [An example](api.md#failure-analysis-from-development) documents the four-frame issue.
 
+## A local timing baseline
+
+After a release build, run `python3 scripts/check_http.py --timings`. This starts a new loopback process, checks the five examples, opens one persistent HTTP/1.1 connection and cycles through the four valid fixtures equally. It checks every response and aborts on a mismatch. After 100 warm-up requests, it measures 4,000 sequential requests, timing from client send to receipt of the complete body. JSON comparisons and fixture reads happen outside the measured interval. Percentiles use the nearest rank.
+
+| Local run | Requests measured | p50 | p95 |
+|---|---:|---:|---:|
+| 1 | 4,000 | 0.254 ms | 0.788 ms |
+| 2 | 4,000 | 0.304 ms | 1.634 ms |
+| 3 | 4,000 | 0.404 ms | 2.501 ms |
+
+Measured on Linux x86-64 in a shared Cloud workspace with three visible virtual CPUs and a two-CPU quota. The host reported an AMD EPYC 7763. The service used Rust 1.101.0, a release build of the Phase 1 engine and a current-thread Tokio runtime. The client used Python 3.12.14. All 12,000 measured responses matched the saved examples.
+
+The variation between runs is worth preserving. The measurements include client overhead, operating system scheduling and local HTTP. They exclude TLS, competing clients, persistence, the broker, the camera and rendering. Treat this as a reproducible baseline, never as a throughput or factory latency guarantee. An isolated comparison would be required to attribute a change to an optimization.
+
 ## Ethical portfolio evidence
 
 Use an authorship note for assisted work. Distinguish borrowed ideas, starter code, original implementation and results you can reproduce. Do not equate an enabled workflow with a passing hosted build. Never imply that a static mockup is an application screenshot or that a replay is a live camera.
