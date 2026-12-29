@@ -1,0 +1,80 @@
+{
+  "outcome": "hold",
+  "counts": {
+    "matched": 4,
+    "mismatched": 2,
+    "uncertain": 0
+  },
+  "possible_swap": [
+    "A2",
+    "B2"
+  ],
+  "slots": [
+    {
+      "slot": "A1",
+      "expected": "CAP-35",
+      "readings": [
+        "CAP-35",
+        "CAP-35",
+        "CAP-35"
+      ],
+      "observed": "CAP-35",
+      "status": "match"
+    },
+    {
+      "slot": "A2",
+      "expected": "6202-2RS",
+      "readings": [
+        "6202-ZZ",
+        "6202-ZZ",
+        "6202-ZZ"
+      ],
+      "observed": "6202-ZZ",
+      "status": "mismatch"
+    },
+    {
+      "slot": "A3",
+      "expected": "SEAL-15",
+      "readings": [
+        "SEAL-15",
+        "SEAL-15",
+        "SEAL-15"
+      ],
+      "observed": "SEAL-15",
+      "status": "match"
+    },
+    {
+      "slot": "B1",
+      "expected": "KEY-05",
+      "readings": [
+        "KEY-05",
+        "KEY-05",
+        "KEY-05"
+      ],
+      "observed": "KEY-05",
+      "status": "match"
+    },
+    {
+      "slot": "B2",
+      "expected": "6202-ZZ",
+      "readings": [
+        "6202-2RS",
+        "6202-2RS",
+        "6202-2RS"
+      ],
+      "observed": "6202-2RS",
+      "status": "mismatch"
+    },
+    {
+      "slot": "B3",
+      "expected": "RING-35",
+      "readings": [
+        "RING-35",
+        "RING-35",
+        "RING-35"
+      ],
+      "observed": "RING-35",
+      "status": "match"
+    }
+  ]
+}

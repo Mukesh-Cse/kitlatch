@@ -1,0 +1,36 @@
+{
+  "recipe": [
+    {"slot": "A1", "sku": "CAP-35"},
+    {"slot": "A2", "sku": "6202-2RS"},
+    {"slot": "A3", "sku": "SEAL-15"},
+    {"slot": "B1", "sku": "KEY-05"},
+    {"slot": "B2", "sku": "6202-ZZ"},
+    {"slot": "B3", "sku": "RING-35"}
+  ],
+  "frames": [
+    [
+      {"slot": "A1", "sku": "CAP-35"},
+      {"slot": "A2", "sku": "6202-2RS"},
+      {"slot": "A3", "sku": "SEAL-15"},
+      {"slot": "B1", "sku": "KEY-05"},
+      {"slot": "B2", "sku": "6202-ZZ"},
+      {"slot": "B3", "sku": "RING-35"}
+    ],
+    [
+      {"slot": "A1", "sku": "CAP-35"},
+      {"slot": "A2", "sku": "6202-ZZ"},
+      {"slot": "A3", "sku": "SEAL-15"},
+      {"slot": "B1", "sku": "KEY-05"},
+      {"slot": "B2", "sku": "6202-ZZ"},
+      {"slot": "B3", "sku": "RING-35"}
+    ],
+    [
+      {"slot": "A1", "sku": "CAP-35"},
+      {"slot": "A2", "sku": "6202-2RS"},
+      {"slot": "A3", "sku": "SEAL-15"},
+      {"slot": "B1", "sku": "KEY-05"},
+      {"slot": "B2", "sku": "6202-ZZ"},
+      {"slot": "B3", "sku": "RING-35"}
+    ]
+  ]
+}
