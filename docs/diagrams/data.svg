@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title description">
+<title id="title">KitLatch entity relationships</title><desc id="description">Foreign keys point towards their parents. One station has role assignments and kits. A kit pins a recipe, has multiple attempts and at most one confirmation. All evidence belongs to a single scan.</desc>
+<rect x="0" y="0" width="1600" height="1050" rx="0" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<g transform="translate(45 40) scale(1.2)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+</g>
+<text x="101" y="65" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0" >One kit, many attempts, one receipt</text>
+<text x="45" y="103" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Arrows point to parent records. Labels show children per parent. A dashed link is optional.</text>
+<rect x="1370" y="33" width="185" height="40" rx="20.0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="1462.5" y="58.25" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >DATA MODEL</text>
+<rect x="50" y="145" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="50" y="145" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="50" y="175" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="67" y="177" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >station_role</text>
+<text x="66" y="225" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK/FK</text>
+<text x="118" y="225" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >station_id</text>
+<text x="66" y="256" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="118" y="256" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >subject</text>
+<text x="66" y="287" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="118" y="287" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >role</text>
+<rect x="450" y="145" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="450" y="145" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="450" y="175" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="467" y="177" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >station</text>
+<text x="466" y="225" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="518" y="225" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >id</text>
+<text x="466" y="256" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >UQ</text>
+<text x="518" y="256" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >code</text>
+<text x="466" y="287" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="518" y="287" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >enabled</text>
+<rect x="850" y="145" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="850" y="145" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="850" y="175" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="867" y="177" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >recipe</text>
+<text x="866" y="225" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="918" y="225" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >id</text>
+<text x="866" y="256" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >UQ</text>
+<text x="918" y="256" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >code + revision</text>
+<text x="866" y="287" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="918" y="287" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >published_at</text>
+<rect x="1250" y="145" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="1250" y="145" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="1250" y="175" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="1267" y="177" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >recipe_slot</text>
+<text x="1266" y="225" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK/FK</text>
+<text x="1318" y="225" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >recipe_id</text>
+<text x="1266" y="256" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="1318" y="256" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >slot</text>
+<text x="1266" y="287" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="1318" y="287" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >sku</text>
+<text x="1266" y="318" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="1318" y="318" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >display_name</text>
+<rect x="50" y="469" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="50" y="469" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="50" y="499" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="67" y="501" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >request_key</text>
+<text x="66" y="549" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="118" y="549" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >subject + key</text>
+<text x="66" y="580" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="118" y="580" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id</text>
+<text x="66" y="611" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="118" y="611" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >fingerprint</text>
+<text x="66" y="642" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="118" y="642" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >response, expires_at</text>
+<rect x="450" y="469" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="450" y="469" width="300" height="50" rx="12" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="450" y="499" width="300" height="20" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="467" y="501" fill="#FFFFFF" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >kit</text>
+<text x="466" y="549" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="518" y="549" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >id</text>
+<text x="466" y="580" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="518" y="580" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >station_id, recipe_id</text>
+<text x="466" y="611" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="518" y="611" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >latest_scan_id</text>
+<text x="466" y="642" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="518" y="642" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >state, version</text>
+<rect x="850" y="469" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="850" y="469" width="300" height="50" rx="12" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="850" y="499" width="300" height="20" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="867" y="501" fill="#FFFFFF" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >scan</text>
+<text x="866" y="549" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="918" y="549" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >id</text>
+<text x="866" y="580" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="918" y="580" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id</text>
+<text x="866" y="611" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="918" y="611" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >state, deadline_at</text>
+<text x="866" y="642" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="918" y="642" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >confirm_until, lease</text>
+<rect x="1250" y="469" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="1250" y="469" width="300" height="50" rx="12" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="1250" y="499" width="300" height="20" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="1267" y="501" fill="#FFFFFF" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >scan_result</text>
+<text x="1266" y="549" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK/FK</text>
+<text x="1318" y="549" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >scan_id</text>
+<text x="1266" y="580" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="1318" y="580" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id + scan_id</text>
+<text x="1266" y="611" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="1318" y="611" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >readings, outcome</text>
+<text x="1266" y="642" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="1318" y="642" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >policy, assessment</text>
+<rect x="450" y="793" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="450" y="793" width="300" height="50" rx="12" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<rect x="450" y="823" width="300" height="20" rx="0" fill="#DCEBE8" stroke="none" stroke-width="1" />
+<text x="467" y="825" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >audit_entry</text>
+<text x="466" y="873" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK</text>
+<text x="518" y="873" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >id</text>
+<text x="466" y="904" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="518" y="904" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id</text>
+<text x="466" y="935" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="518" y="935" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >scan_id (optional)</text>
+<text x="466" y="966" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="518" y="966" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >actor, event, time</text>
+<rect x="1250" y="793" width="300" height="196" rx="12" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<rect x="1250" y="793" width="300" height="50" rx="12" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="1250" y="823" width="300" height="20" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="1267" y="825" fill="#FFFFFF" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0" >confirmation</text>
+<text x="1266" y="873" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >PK/FK</text>
+<text x="1318" y="873" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id</text>
+<text x="1266" y="904" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >UQ</text>
+<text x="1318" y="904" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >scan_id</text>
+<text x="1266" y="935" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" >FK</text>
+<text x="1318" y="935" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >kit_id + scan_id</text>
+<text x="1266" y="966" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0" ></text>
+<text x="1318" y="966" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" >actor, confirmed_at</text>
+<path d="M350 241 L450 241" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M350 241 L450 241" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(450 241) rotate(0)"/>
+<rect x="373.6" y="227" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="400" y="246" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M1250 241 L1150 241" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1250 241 L1150 241" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1150 241) rotate(180)"/>
+<rect x="1183.3" y="227" width="33.4" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="1200" y="246" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >6*</text>
+<path d="M530 469 L530 341" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M530 469 L530 341" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(530 341) rotate(270)"/>
+<rect x="503.6" y="391" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="530" y="410" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M680 469 L680 405 L1000 405 L1000 341" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M680 469 L680 405 L1000 405 L1000 341" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1000 341) rotate(270)"/>
+<rect x="804.6" y="391" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="831" y="410" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M350 565 L450 565" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M350 565 L450 565" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(450 565) rotate(0)"/>
+<rect x="373.6" y="551" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="400" y="570" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M850 530 L750 530" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M850 530 L750 530" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(750 530) rotate(180)"/>
+<rect x="773.6" y="516" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="800" y="535" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M750 616 L850 616" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M750 616 L850 616" fill="none" stroke="#486371" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#486371" transform="translate(850 616) rotate(0)"/>
+<rect x="773.6" y="602" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="800" y="621" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..1</text>
+<path d="M1250 565 L1150 565" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1250 565 L1150 565" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1150 565) rotate(180)"/>
+<rect x="1173.6" y="551" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="1200" y="570" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..1</text>
+<path d="M525 793 L525 665" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M525 793 L525 665" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(525 665) rotate(270)"/>
+<rect x="498.6" y="715" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="525" y="734" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M750 917 L1050 917 L1050 665" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M750 917 L1050 917 L1050 665" fill="none" stroke="#486371" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#486371" transform="translate(1050 665) rotate(270)"/>
+<rect x="883.6" y="903" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="910" y="922" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..N</text>
+<path d="M1250 845 L811 845 L811 730 L681 730 L681 665" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1250 845 L811 845 L811 730 L681 730 L681 665" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(681 665) rotate(270)"/>
+<rect x="886.6" y="831" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="913" y="850" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..1</text>
+<path d="M1400 793 L1400 665" fill="none" stroke="#F0F5F4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1400 793 L1400 665" fill="none" stroke="#006C5D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1400 665) rotate(270)"/>
+<rect x="1373.6" y="715" width="52.8" height="27" rx="6" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<text x="1400" y="734" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >0..1</text>
+<text x="50" y="815" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >INTEGRITY RULES</text>
+<text x="50" y="852" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >* Six slots after publication.</text>
+<text x="50" y="882" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Composite keys keep attempts</text>
+<text x="50" y="912" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >and receipts on the same kit.</text>
+<text x="50" y="942" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >A scan can be the latest for</text>
+<text x="50" y="972" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >at most one kit.</text>
+<path d="M50 1014 L1550 1014" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="50" y="1038" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="start" letter-spacing="0" >PK = Primary key    |    FK = Foreign key    |    UQ = Unique constraint    |    N = Many    •    Selected columns shown. See the architecture notes for all constraints.</text>
+</svg>

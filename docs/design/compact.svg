@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="872" viewBox="0 0 1500 872" role="img" aria-labelledby="title description">
+<title id="title">KitLatch compact layouts</title><desc id="description">Three proposed narrow station views. Left awaits a scan, center shows a swap and right shows the loss of connectivity. Compact layouts retain two rows of three slots.</desc>
+<rect x="0" y="0" width="1500" height="872" rx="0" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<g transform="translate(45 40) scale(1.2)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+</g>
+<text x="101" y="65" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0" >Compact station views</text>
+<text x="45" y="103" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >The pocket map keeps its physical orientation. The next useful action stays within reach.</text>
+<rect x="1270" y="33" width="185" height="40" rx="20.0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="1362.5" y="58.25" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >INTERFACE STUDY</text>
+<g transform="translate(45 149)">
+<rect x="0" y="0" width="420" height="625" rx="17" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.3" />
+<rect x="0" y="0" width="420" height="60" rx="17" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="30" width="420" height="30" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<g transform="translate(20 19) scale(0.9)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+</g>
+<text x="65" y="39" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" >KitLatch</text>
+<text x="395" y="37" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="0" >Bench 02</text>
+<text x="22" y="108" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" >KT-1042</text>
+<text x="397" y="106" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="end" letter-spacing="0" >PUMP-07  /  Rev 3</text>
+<text x="22" y="161" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" >Ready for first scan</text>
+<text x="22" y="192" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Place the tray with A1 at the upper left.</text>
+<rect x="21" y="219" width="378" height="164" rx="12" fill="#304C55" stroke="none" stroke-width="1" />
+<rect x="30" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="87" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A1</text>
+<text x="87" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<rect x="153" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="210" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A2</text>
+<text x="210" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<rect x="276" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="333" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A3</text>
+<text x="333" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<rect x="30" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="87" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B1</text>
+<text x="87" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<rect x="153" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="210" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B2</text>
+<text x="210" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<rect x="276" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="333" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B3</text>
+<text x="333" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Waiting</text>
+<text x="22" y="430" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >Before scanning</text>
+<text x="22" y="462" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Keep all six labels visible and the tray</text>
+<text x="22" y="487" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >still until you finish the check.</text>
+<rect x="22" y="549" width="376" height="53" rx="9" fill="#006C5D" stroke="none" stroke-width="1" />
+<text x="210" y="582" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >Scan tray</text>
+</g>
+<g transform="translate(540 149)">
+<rect x="0" y="0" width="420" height="625" rx="17" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.3" />
+<rect x="0" y="0" width="420" height="60" rx="17" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="30" width="420" height="30" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<g transform="translate(20 19) scale(0.9)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+</g>
+<text x="65" y="39" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" >KitLatch</text>
+<text x="395" y="37" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="0" >Bench 02</text>
+<text x="22" y="108" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" >KT-1042</text>
+<text x="397" y="106" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="end" letter-spacing="0" >PUMP-07  /  Rev 3</text>
+<text x="22" y="161" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" >Check A2 and B2</text>
+<text x="22" y="192" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Two bearing labels appear reversed.</text>
+<rect x="21" y="219" width="378" height="164" rx="12" fill="#304C55" stroke="none" stroke-width="1" />
+<rect x="30" y="228" width="114" height="70" rx="6" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="42" y="255" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A1</text>
+<circle cx="121" cy="249" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(121 249) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="42" y="282" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >CAP-35</text>
+<rect x="153" y="228" width="114" height="70" rx="6" fill="#FFEBDA" stroke="none" stroke-width="1" />
+<text x="165" y="255" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A2</text>
+<circle cx="244" cy="249" r="9" fill="#A4390B" stroke="none" stroke-width="1"/>
+<g transform="translate(244 249) scale(0.9)">
+<path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="165" y="282" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<rect x="276" y="228" width="114" height="70" rx="6" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="288" y="255" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A3</text>
+<circle cx="367" cy="249" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(367 249) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="288" y="282" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >SEAL-15</text>
+<rect x="30" y="304" width="114" height="70" rx="6" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="42" y="331" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B1</text>
+<circle cx="121" cy="325" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(121 325) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="42" y="358" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >KEY-05</text>
+<rect x="153" y="304" width="114" height="70" rx="6" fill="#FFEBDA" stroke="none" stroke-width="1" />
+<text x="165" y="331" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B2</text>
+<circle cx="244" cy="325" r="9" fill="#A4390B" stroke="none" stroke-width="1"/>
+<g transform="translate(244 325) scale(0.9)">
+<path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="165" y="358" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<rect x="276" y="304" width="114" height="70" rx="6" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="288" y="331" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B3</text>
+<circle cx="367" cy="325" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(367 325) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="288" y="358" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" >RING-35</text>
+<text x="22" y="428" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.3" >SLOT</text>
+<text x="102" y="428" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.3" >OBSERVED</text>
+<text x="258" y="428" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.3" >EXPECTED</text>
+<text x="22" y="462" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >A2</text>
+<text x="102" y="462" fill="#A4390B" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<text x="258" y="462" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<text x="22" y="495" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >B2</text>
+<text x="102" y="495" fill="#A4390B" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<text x="258" y="495" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<rect x="22" y="549" width="376" height="53" rx="9" fill="#006C5D" stroke="none" stroke-width="1" />
+<text x="210" y="582" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >Scan again</text>
+</g>
+<g transform="translate(1035 149)">
+<rect x="0" y="0" width="420" height="625" rx="17" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.3" />
+<rect x="0" y="0" width="420" height="60" rx="17" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="30" width="420" height="30" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<g transform="translate(20 19) scale(0.9)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+</g>
+<text x="65" y="39" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" >KitLatch</text>
+<text x="395" y="37" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="0" >Offline</text>
+<text x="22" y="108" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" >KT-1042</text>
+<text x="397" y="106" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="end" letter-spacing="0" >PUMP-07  /  Rev 3</text>
+<text x="22" y="161" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" >Connection lost</text>
+<text x="22" y="192" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Showing scan 01 from 09:41:04.</text>
+<rect x="21" y="219" width="378" height="164" rx="12" fill="#81969D" stroke="none" stroke-width="1" />
+<rect x="30" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="87" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A1</text>
+<text x="87" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<rect x="153" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="210" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A2</text>
+<text x="210" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<rect x="276" y="228" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="333" y="256" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >A3</text>
+<text x="333" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<rect x="30" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="87" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B1</text>
+<text x="87" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<rect x="153" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="210" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B2</text>
+<text x="210" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<rect x="276" y="304" width="114" height="70" rx="6" fill="#E9EEEF" stroke="none" stroke-width="1" />
+<text x="333" y="332" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >B3</text>
+<text x="333" y="356" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" >Previous</text>
+<text x="22" y="430" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >Confirmation unavailable</text>
+<text x="22" y="462" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Reconnect to check the latest scan.</text>
+<text x="22" y="487" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >No action will be sent in the meantime.</text>
+<rect x="22" y="549" width="376" height="53" rx="9" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="210" y="582" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0" >Reconnect</text>
+</g>
+<text x="45" y="818" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >01    /    NO EVIDENCE YET</text>
+<text x="540" y="818" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >02    /    POSITION MISMATCH</text>
+<text x="1035" y="818" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >03    /    LOST CONNECTION</text>
+<text x="45" y="856" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >Proposed station design for narrow windows. Only the center panel uses evidence from the Phase 1 assessment API.</text>
+</svg>

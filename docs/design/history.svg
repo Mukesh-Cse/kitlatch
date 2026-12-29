@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="900" viewBox="0 0 1460 900" role="img" aria-labelledby="title description">
+<title id="title">KitLatch history | review study</title><desc id="description">A timeline compares a hold at 09:41 with the accepted rescan and the operator receipt. The two observed labels change in A2 and B2. Times, people and confirmation are illustrative.</desc>
+<rect x="0" y="0" width="1460" height="900" rx="0" fill="#F4F7F6" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1460" height="77" rx="0" fill="#112D35" stroke="none" stroke-width="1" />
+<g transform="translate(43 26) scale(1.1)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#FFFFFF" stroke="none" stroke-width="1" />
+</g>
+<text x="95" y="49" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0" >KitLatch</text>
+<path d="M250 20 L250 57" fill="none" stroke="#37565F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="295" y="48" fill="#BDCFD5" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" >Inspect</text>
+<rect x="410" y="73" width="93" height="4" rx="0" fill="#ABE6CB" stroke="none" stroke-width="1" />
+<text x="419" y="48" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" >History</text>
+<circle cx="1093" cy="39" r="5" fill="#ABE6CB" stroke="none" stroke-width="1"/>
+<text x="1110" y="45" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" >Bench 02</text>
+<path d="M1234 24 L1234 53" fill="none" stroke="#426169" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1283" cy="39" r="17" fill="#2B4A53" stroke="none" stroke-width="1"/>
+<circle cx="1283" cy="34" r="4" fill="none" stroke="#D8E9E6" stroke-width="1.8"/>
+<path d="M1275 47 Q1283 35 1291 47" fill="none" stroke="#D8E9E6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1312" y="45" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" >Operator</text>
+<path d="M1403 37 l6 6 l6 -6" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="139" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" >History</text>
+<path d="M135 125 l6 6 l-6 6" fill="none" stroke="#486371" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="164" y="141" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0" >KT-1042</text>
+<rect x="330" y="112" width="126" height="37" rx="18.5" fill="#DCF2E9" stroke="none" stroke-width="1" />
+<text x="393.0" y="136.1" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" >Confirmed</text>
+<text x="1416" y="138" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="end" letter-spacing="0" >Bench 02   /   PUMP-07   /   Revision 3</text>
+<rect x="44" y="180" width="422" height="628" rx="17" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.4" />
+<text x="72" y="226" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" >Inspection trail</text>
+<text x="73" y="259" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.3" >10 SEPTEMBER 2026    /    LOCAL TIME</text>
+<path d="M91 314 L91 656" fill="none" stroke="#C6D7D6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="91" cy="311" r="17" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="311" r="11" fill="#A4390B" stroke="none" stroke-width="1"/>
+<g transform="translate(91 311) scale(1.1)">
+<path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="121" y="315" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0" >09:41:04</text>
+<text x="121" y="345" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" >Scan 01 held</text>
+<text x="121" y="372" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" >A2 and B2 differed.</text>
+<circle cx="91" cy="426" r="17" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="426" r="8" fill="#FFFFFF" stroke="#486371" stroke-width="3"/>
+<text x="121" y="430" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0" >09:42:16</text>
+<text x="121" y="460" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" >Rescan requested</text>
+<text x="121" y="487" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" >New attempt issued.</text>
+<circle cx="91" cy="541" r="17" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="541" r="11" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(91 541) scale(1.1)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="121" y="545" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0" >09:42:18</text>
+<text x="121" y="575" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" >Scan 02 matched</text>
+<text x="121" y="602" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" >All six labels agreed.</text>
+<circle cx="91" cy="656" r="17" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="656" r="11" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(91 656) scale(1.1)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="121" y="660" fill="#486371" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0" >09:42:25</text>
+<text x="121" y="690" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" >Operator confirmed</text>
+<text x="121" y="717" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" >Receipt recorded for scan 02.</text>
+<path d="M72 747 L438 747" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="780" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" >History is read only.</text>
+<rect x="492" y="180" width="924" height="628" rx="17" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.4" />
+<text x="523" y="226" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" >What changed between scans?</text>
+<text x="523" y="260" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" >A2 and B2 now match the original recipe. The other four pockets stayed the same.</text>
+<text x="524" y="319" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >POCKET</text>
+<text x="652" y="319" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >SCAN 01   /   HELD</text>
+<text x="921" y="319" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >SCAN 02   /   MATCH</text>
+<text x="1185" y="319" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >EXPECTED</text>
+<path d="M524 337 L1382 337" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="376" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A1</text>
+<circle cx="663" cy="370" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(663 370) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="376" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >CAP-35</text>
+<circle cx="931" cy="370" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 370) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="376" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >CAP-35</text>
+<text x="1186" y="376" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >CAP-35</text>
+<rect x="516" y="397" width="874" height="50" rx="6" fill="#FDF2E6" stroke="none" stroke-width="1" />
+<text x="524" y="430" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A2</text>
+<circle cx="663" cy="424" r="9" fill="#A4390B" stroke="none" stroke-width="1"/>
+<g transform="translate(663 424) scale(0.9)">
+<path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="430" fill="#A4390B" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<circle cx="931" cy="424" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 424) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="430" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<text x="1186" y="430" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<path d="M852 424 h24 m-6 -6 l6 6 l-6 6" fill="none" stroke="#486371" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="484" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >A3</text>
+<circle cx="663" cy="478" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(663 478) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="484" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >SEAL-15</text>
+<circle cx="931" cy="478" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 478) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="484" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >SEAL-15</text>
+<text x="1186" y="484" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >SEAL-15</text>
+<text x="524" y="538" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B1</text>
+<circle cx="663" cy="532" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(663 532) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="538" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >KEY-05</text>
+<circle cx="931" cy="532" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 532) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="538" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >KEY-05</text>
+<text x="1186" y="538" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >KEY-05</text>
+<rect x="516" y="559" width="874" height="50" rx="6" fill="#FDF2E6" stroke="none" stroke-width="1" />
+<text x="524" y="592" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B2</text>
+<circle cx="663" cy="586" r="9" fill="#A4390B" stroke="none" stroke-width="1"/>
+<g transform="translate(663 586) scale(0.9)">
+<path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="592" fill="#A4390B" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >6202-2RS</text>
+<circle cx="931" cy="586" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 586) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="592" fill="#006C5D" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<text x="1186" y="592" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >6202-ZZ</text>
+<path d="M852 586 h24 m-6 -6 l6 6 l-6 6" fill="none" stroke="#486371" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="646" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0" >B3</text>
+<circle cx="663" cy="640" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(663 640) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="687" y="646" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >RING-35</text>
+<circle cx="931" cy="640" r="9" fill="#006C5D" stroke="none" stroke-width="1"/>
+<g transform="translate(931 640) scale(0.9)">
+<path d="M-4.9 0 L-1.6 3.1 L4.9 -3.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="953" y="646" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >RING-35</text>
+<text x="1186" y="646" fill="#112D35" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >RING-35</text>
+<path d="M523 684 L1385 684" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="722" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.3" >RECEIPT    /    SCAN 02</text>
+<text x="524" y="762" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" >Confirmed at 09:42:25 by operator OP-07</text>
+<text x="1382" y="762" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="end" letter-spacing="0" >Policy v1</text>
+<path d="M44 843 L1416 843" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="878" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.3" >INTERFACE STUDY    /    EGUI</text>
+<text x="1416" y="878" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" >Illustrative history and receipt   •   Label evidence from two Rust assessments</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="784" viewBox="0 0 1460 784" role="img" aria-labelledby="title description">
+<title id="title">KitLatch target architecture</title><desc id="description">The egui station uses HTTPS to the Rust service. PostgreSQL owns state. The MQTT broker connects the Rust service and the camera. Optional speech can read evidence through the station.</desc>
+<rect x="0" y="0" width="1460" height="784" rx="0" fill="#F0F5F4" stroke="none" stroke-width="1" />
+<g transform="translate(45 40) scale(1.2)">
+<rect x="0" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="0" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="0" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="0" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+<rect x="12" y="13" width="9" height="10" rx="2.4" fill="#006C5D" stroke="none" stroke-width="1" />
+<rect x="24" y="13" width="9" height="10" rx="2.4" fill="#112D35" stroke="none" stroke-width="1" />
+</g>
+<text x="101" y="65" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0" >One service owns the decision</text>
+<text x="45" y="103" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >The operator confirms a tray. The camera reports labels. Only the Rust service can commit a receipt.</text>
+<rect x="1230" y="33" width="185" height="40" rx="20.0" fill="#112D35" stroke="none" stroke-width="1" />
+<text x="1322.5" y="58.25" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >TARGET SYSTEM</text>
+<rect x="45" y="147" width="330" height="221" rx="15" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<text x="69" y="181" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >01    /    OPERATOR STATION</text>
+<text x="69" y="225" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >egui desktop</text>
+<path d="M69 245 L351 245" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="69" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Inspect the 2 × 3 tray</text>
+<text x="69" y="310" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Request a fresh scan</text>
+<text x="69" y="340" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Confirm after physical review</text>
+<rect x="510" y="147" width="440" height="221" rx="15" fill="#112D35" stroke="#112D35" stroke-width="1.5" />
+<text x="534" y="181" fill="#ABE6CB" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >02    /    TRUSTED APPLICATION</text>
+<text x="534" y="225" fill="#FFFFFF" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >Rust + axum</text>
+<path d="M534 245 L926 245" fill="none" stroke="#3A5259" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="534" y="280" fill="#F1F8F5" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Check station access and recipe</text>
+<text x="534" y="310" fill="#F1F8F5" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Compare readings by pocket</text>
+<text x="534" y="340" fill="#F1F8F5" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Serialize rescans and sign-off</text>
+<rect x="1085" y="147" width="330" height="221" rx="15" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<text x="1109" y="181" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >03    /    DURABLE STATE</text>
+<text x="1109" y="225" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >PostgreSQL</text>
+<path d="M1109 245 L1391 245" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1109" y="280" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Pinned recipe revisions</text>
+<text x="1109" y="310" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Pending scans and results</text>
+<text x="1109" y="340" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Audit trail and receipts</text>
+<rect x="45" y="475" width="330" height="212" rx="15" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="69" y="509" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >OPTIONAL    /    READ ONLY</text>
+<text x="69" y="553" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >Voice assistance</text>
+<path d="M69 573 L351 573" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="69" y="608" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Transcribe locally</text>
+<text x="69" y="638" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Select a permitted question</text>
+<text x="69" y="668" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Read current evidence</text>
+<rect x="510" y="475" width="440" height="212" rx="15" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<text x="534" y="509" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >04    /    MESSAGING</text>
+<text x="534" y="553" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >MQTT broker</text>
+<path d="M534 573 L926 573" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="534" y="608" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >QoS 1 with non-retained messages</text>
+<text x="534" y="638" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Station-scoped publish permissions</text>
+<text x="534" y="668" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Retry with the same scan ID</text>
+<rect x="1085" y="475" width="330" height="212" rx="15" fill="#FFFFFF" stroke="#C6D7D6" stroke-width="1.5" />
+<text x="1109" y="509" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.3" >05    /    FIXED CAMERA</text>
+<text x="1109" y="553" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" >Python + OpenCV</text>
+<path d="M1109 573 L1391 573" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1109" y="608" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Register tray orientation</text>
+<text x="1109" y="638" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Decode six label regions</text>
+<text x="1109" y="668" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" >Return three sets of reads</text>
+<path d="M376 262 L509 262" fill="none" stroke="#006C5D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(376 262) rotate(180)"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(509 262) rotate(0)"/>
+<text x="442.5" y="248" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >HTTPS</text>
+<path d="M951 262 L1084 262" fill="none" stroke="#006C5D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(951 262) rotate(180)"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1084 262) rotate(0)"/>
+<text x="1017.5" y="248" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >sqlx</text>
+<path d="M730 369 L730 474" fill="none" stroke="#006C5D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(730 369) rotate(270)"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(730 474) rotate(90)"/>
+<text x="744" y="426.5" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" >Capture / observation</text>
+<path d="M951 584 L1084 584" fill="none" stroke="#006C5D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(951 584) rotate(180)"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#006C5D" transform="translate(1084 584) rotate(0)"/>
+<text x="1017.5" y="570" fill="#006C5D" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0" >MQTT</text>
+<path d="M160 369 L160 474" fill="none" stroke="#486371" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M0 0 L-10 -6.5 L-10 6.5 Z" fill="#486371" transform="translate(160 369) rotate(270)"/>
+<text x="174" y="426.5" fill="#486371" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" >Read tool</text>
+<path d="M45 722 L1415 722" fill="none" stroke="#C6D7D6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="45" y="758" fill="#112D35" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" >Phase 1 runs only the local assessment rule and its HTTP adapter. The other components are planned.</text>
+</svg>
